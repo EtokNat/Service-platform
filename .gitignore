@@ -1,0 +1,20 @@
+# Ignore WordPress core
+/wp-admin/
+/wp-includes/
+
+# Track only our plugin and theme
+/wp-content/plugins/*
+!/wp-content/plugins/sp-core/
+/wp-content/themes/*
+!/wp-content/themes/service-platform/
+
+# Ignore uploads, config and env
+/wp-content/uploads/
+/wp-config.php
+/.env
+
+# Node, composer, OS files
+node_modules/
+vendor/
+.DS_Store
+*.log

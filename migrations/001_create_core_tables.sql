@@ -1,0 +1,3 @@
+-- (Optional) SQL fallback copy of the tables created by sp-core plugin activation.
+-- You can import this manually if you prefer SQL migrations instead of plugin activation.
+-- (The plugin uses dbDelta() and will create these tables automatically on activation.)
